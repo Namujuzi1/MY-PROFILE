@@ -1,0 +1,70 @@
+.Queen{
+    height: 100px;
+    width: 60%;
+    background-color: paleturquoise;
+    margin-bottom: 10px;
+    padding-top: 15px;
+    }
+.King{
+    height: 300px;
+    width: 60%;
+    background-color: pink;
+    margin-bottom: 10px;
+}
+.Princess{
+    height: 300px;
+    width: 60%;
+    background-color: darkgreen;
+    margin-bottom:15px ;
+}
+.Prince{
+    height: 100px;
+    width: 60%;
+    background-color: orangered;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.home{
+    height: 70px;
+    width: 15%;
+    background-color: gray;
+    font-size:xx-large;
+    margin-left: 15px;
+}
+.about{
+    height:70px ;
+    width: 15%;
+    background-color: saddlebrown;
+    font-size: xx-large;
+    margin-left: 15px;
+}
+.contact{
+    height: 70px;
+    width: 15%;
+    background-color: tan;
+    font-size: x-large;
+    margin-left: 15px;
+}
+.Esther{
+    height: 300px;
+    width: 40%;
+    background-color: lightcoral;
+    float: left;
+}
+.Eron{
+    height: 300px;
+    width: 40%;
+    background-color: lightslategrey;
+    float: right;
+}
+.cow{
+   height:150px ;
+   width:100% ;
+   background-color: gray;
+   margin-bottom:10px ;
+}
+.goat{
+    height: 140px;
+    width: 90%;
+    background-color: olive;
+}

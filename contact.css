@@ -1,0 +1,52 @@
+.BULL{
+  height: 100px;  
+  width: 40%;
+  background-color: grey;
+  margin-bottom: 10px;
+}
+.HOME{
+    height: 100px;
+    width: 10%;
+    background-color: skyblue;
+    padding-top: 5px;
+}
+.ABOUT{
+  height: 100px;
+  width: 10%;
+  background-color: hotpink;
+}
+.CONTACT{
+  height: 100px;
+  width: 10%;
+  background-color: lightslategray;
+}
+.BEST{
+  height: 100px;
+  width: 40%;
+  background-color: thistle;
+  margin-bottom: 10%;
+}
+.GOOD{
+  height: 100px;
+  width: 40%;
+  background-color: teal;
+  margin-top: -150px;
+}
+.BETTER{
+  height: 200px;
+  width: 40%;
+  background-color: grey;
+  margin-top: 15px;
+}
+.GENTLE{
+  height: 200px;
+  width: 40%;
+  background-color: olive;
+  margin-top: -150px;
+}
+.FOT{
+height: 90px;
+width:40% ;
+background-color: red;
+margin-top:400px
+}

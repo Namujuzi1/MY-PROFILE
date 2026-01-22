@@ -1,0 +1,43 @@
+.HOPE{
+    height:100px ;
+    width: 80%; ;
+    background-color:grey ;
+    margin-bottom: 10px;
+}
+.ELIJAH{
+ height: 250px;   
+width: 80%;
+background-color: silver;
+margin-bottom: 10px;
+}
+.ELVIS{
+    height: 250px;
+    width: 80%;
+    background-color: steelblue;
+    margin-bottom: 10px;
+}
+.EDVIN{
+    height: 250px;
+    width: 80%;
+    background-color: slategray;
+    margin-bottom: 10px;
+}
+.ESTHER{
+    height: 90px;
+    width: 80%;
+    background-color: tan;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.shimat{
+    height: 250px;
+    width: 47%;
+    background-color: tomato;
+    float: left;
+}
+.Rita{
+    height: 250px;
+    width: 49%;
+    background-color: purple;
+    float: right;
+}
